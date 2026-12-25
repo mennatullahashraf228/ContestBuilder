@@ -1,0 +1,61 @@
+﻿Id,Name,Topic,Difficulty,Url
+1,Two Sum,Arrays,Easy,https://leetcode.com/problems/two-sum/
+2,Number of Islands,Graphs,Medium,https://leetcode.com/problems/number-of-islands/
+3,Coin Change,DP,Medium,https://leetcode.com/problems/coin-change/
+4,Climbing Stairs,DP,Easy,https://leetcode.com/problems/climbing-stairs/
+5,GCD Sum,Math,Easy,https://codeforces.com/problemset/problem/1498/A
+6,Activity Selection,Greedy,Medium,https://practice.geeksforgeeks.org/problems/activity-selection-1587115620/1
+7,Longest Substring Without Repeating Characters,Strings,Medium,https://leetcode.com/problems/longest-substring-without-repeating-characters/
+8,Shortest Path in Binary Matrix,Graphs,Medium,https://leetcode.com/problems/shortest-path-in-binary-matrix/
+9,Valid Parentheses,Strings,Easy,https://leetcode.com/problems/valid-parentheses/
+10,Jump Game,Greedy,Medium,https://leetcode.com/problems/jump-game/
+11,Merge Intervals,Arrays,Medium,https://leetcode.com/problems/merge-intervals/
+12,Top K Frequent Elements,Arrays,Medium,https://leetcode.com/problems/top-k-frequent-elements/
+13,Unique Paths,DP,Medium,https://leetcode.com/problems/unique-paths/
+14,Detect Cycle in an Undirected Graph,Graphs,Hard,https://practice.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1
+15,Best Time to Buy and Sell Stock,Arrays,Easy,https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+16,Contains Duplicate,Arrays,Easy,https://leetcode.com/problems/contains-duplicate/
+17,Maximum Subarray,Arrays,Medium,https://leetcode.com/problems/maximum-subarray/
+18,Product of Array Except Self,Arrays,Medium,https://leetcode.com/problems/product-of-array-except-self/
+19,3Sum,Arrays,Medium,https://leetcode.com/problems/3sum/
+20,Container With Most Water,Arrays,Medium,https://leetcode.com/problems/container-with-most-water/
+21,Trapping Rain Water,Arrays,Hard,https://leetcode.com/problems/trapping-rain-water/
+22,Flood Fill,Graphs,Easy,https://leetcode.com/problems/flood-fill/
+23,Find if Path Exists in Graph,Graphs,Easy,https://leetcode.com/problems/find-if-path-exists-in-graph/
+24,Clone Graph,Graphs,Medium,https://leetcode.com/problems/clone-graph/
+25,Course Schedule,Graphs,Medium,https://leetcode.com/problems/course-schedule/
+26,Rotting Oranges,Graphs,Medium,https://leetcode.com/problems/rotting-oranges/
+27,Network Delay Time,Graphs,Medium,https://leetcode.com/problems/network-delay-time/
+28,Word Ladder,Graphs,Hard,https://leetcode.com/problems/word-ladder/
+29,Min Cost Climbing Stairs,DP,Easy,https://leetcode.com/problems/min-cost-climbing-stairs/
+30,House Robber,DP,Medium,https://leetcode.com/problems/house-robber/
+31,Longest Increasing Subsequence,DP,Medium,https://leetcode.com/problems/longest-increasing-subsequence/
+32,Longest Common Subsequence,DP,Medium,https://leetcode.com/problems/longest-common-subsequence/
+33,Partition Equal Subset Sum,DP,Medium,https://leetcode.com/problems/partition-equal-subset-sum/
+34,Word Break,DP,Medium,https://leetcode.com/problems/word-break/
+35,Edit Distance,DP,Medium,https://leetcode.com/problems/edit-distance/
+36,Palindrome Number,Math,Easy,https://leetcode.com/problems/palindrome-number/
+37,Fizz Buzz,Math,Easy,https://leetcode.com/problems/fizz-buzz/
+38,Sqrt(x),Math,Easy,https://leetcode.com/problems/sqrtx/
+39,Happy Number,Math,Easy,https://leetcode.com/problems/happy-number/
+40,Excel Sheet Column Number,Math,Easy,https://leetcode.com/problems/excel-sheet-column-number/
+41,Count Primes,Math,Medium,https://leetcode.com/problems/count-primes/
+42,Factorial Trailing Zeroes,Math,Medium,https://leetcode.com/problems/factorial-trailing-zeroes/
+43,Pow Function,Math,Medium,https://leetcode.com/problems/powx-n/
+44,Max Points on a Line,Math,Hard,https://leetcode.com/problems/max-points-on-a-line/
+45,Assign Cookies,Greedy,Easy,https://leetcode.com/problems/assign-cookies/
+46,Lemonade Change,Greedy,Easy,https://leetcode.com/problems/lemonade-change/
+47,Best Time to Buy and Sell Stock II,Greedy,Medium,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+48,Jump Game II,Greedy,Medium,https://leetcode.com/problems/jump-game-ii/
+49,Gas Station,Greedy,Medium,https://leetcode.com/problems/gas-station/
+50,Non-overlapping Intervals,Greedy,Medium,https://leetcode.com/problems/non-overlapping-intervals/
+51,Partition Labels,Greedy,Medium,https://leetcode.com/problems/partition-labels/
+52,Candy,Greedy,Hard,https://leetcode.com/problems/candy/
+53,Valid Anagram,Strings,Easy,https://leetcode.com/problems/valid-anagram/
+54,Valid Palindrome,Strings,Easy,https://leetcode.com/problems/valid-palindrome/
+55,Longest Common Prefix,Strings,Easy,https://leetcode.com/problems/longest-common-prefix/
+56,Find the Index of the First Occurrence in a String,Strings,Easy,https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
+57,Group Anagrams,Strings,Medium,https://leetcode.com/problems/group-anagrams/
+58,Longest Palindromic Substring,Strings,Medium,https://leetcode.com/problems/longest-palindromic-substring/
+59,String to Integer (atoi),Strings,Medium,https://leetcode.com/problems/string-to-integer-atoi/
+60,Minimum Window Substring,Strings,Hard,https://leetcode.com/problems/minimum-window-substring/
